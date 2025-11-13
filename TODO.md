@@ -1,0 +1,2 @@
+- [x] Edit lib/main.dart to add color: Colors.black to the "Tips Pengisian" Text widget
+- [x] Edit lib/main.dart to add color: Colors.black to the tips description Text widget
